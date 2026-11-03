@@ -20,16 +20,23 @@ import blurPink from "@/assets/sw/blur-pink.webp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sha's Worlds — Where Creativity Meets Consciousness" },
+      { title: "SHA's Worlds | Multidimensional Creator of Worlds" },
       {
         name: "description",
         content:
-          "SHA: music, film, fashion and immersive technology. One multidimensional world. The Debut EP transmits sequentially starting January.",
+          "Bridging spacetimes through music, film, fashion, and immersive experiences. Discover SHA's debut EP, coming January 2027.",
       },
-      { property: "og:title", content: "Sha's Worlds — Where Creativity Meets Consciousness" },
+      { property: "og:title", content: "SHA's Worlds | Multidimensional Creator of Worlds" },
       {
         property: "og:description",
-        content: "The Debut EP transmits sequentially starting January. Enter the world.",
+        content:
+          "Bridging spacetimes through music, film, fashion, and immersive experiences. Discover SHA's debut EP, coming January 2027.",
+      },
+      { name: "twitter:title", content: "SHA's Worlds | Multidimensional Creator of Worlds" },
+      {
+        name: "twitter:description",
+        content:
+          "Bridging spacetimes through music, film, fashion, and immersive experiences. Discover SHA's debut EP, coming January 2027.",
       },
       { property: "og:url", content: "https://shasworlds.com/" },
       { property: "og:type", content: "website" },
