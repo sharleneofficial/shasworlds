@@ -10,7 +10,7 @@ import heroVideo720 from "@/assets/sw/hero-720.mp4";
 import vault from "@/assets/sw/vault.webp";
 import dome from "@/assets/sw/dome.webp";
 import aboutCity from "@/assets/sw/about-city.webp";
-import shaCutout from "@/assets/sw/sha-banner-cutout.webp.asset.json";
+import shaCutout from "@/assets/sw/sha-cutout.webp";
 import blurMusic from "@/assets/sw/blur-music.webp";
 import blurFashion from "@/assets/sw/blur-fashion.webp";
 import blurFilm from "@/assets/sw/blur-film.webp";
@@ -379,11 +379,11 @@ function Index() {
         <div className="city-veil" aria-hidden="true" />
         <section id="about" className="about-sec">
           <img
-            className="about-portrait"
-            src={shaCutout.url}
-            alt="SHA, rainbow-haired, wearing an iridescent top"
-            width={664}
-            height={637}
+            className="about-cut"
+            src={shaCutout}
+            alt="SHA, rainbow-haired, gazing upward"
+            width={900}
+            height={900}
             loading="lazy"
             decoding="async"
           />
