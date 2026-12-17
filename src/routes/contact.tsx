@@ -14,7 +14,7 @@ import {
 } from "@/components/sw-icons";
 import { contactGroups, contactIntro, type ContactIcon } from "@/lib/contact-links";
 import aboutCity from "@/assets/sw/about-city.webp";
-import shaPortrait from "@/assets/sw/sha-contact-portrait.webp.asset.json";
+import shaPortrait from "@/assets/sw/sha-banner-cutout.webp.asset.json";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -80,9 +80,9 @@ function ContactPage() {
         <img
           className="contact-portrait"
           src={shaPortrait.url}
-          alt="SHA, rainbow-haired, wearing iridescent headphones"
-          width={900}
-          height={900}
+          alt="SHA, rainbow-haired, wearing an iridescent top"
+          width={664}
+          height={637}
           decoding="async"
         />
         <div className="about-inner">
